@@ -3,4 +3,5 @@
 
 # Documentations
 * [Lets Go Project Specification ](https://github.com/pnc-virtual-company/2020-G1-letsgo/blob/master/01%20-%20LETS-GO%20%20-%20PRESENTATION.pdf) -**` Read Details`**
-* [WIDGETS LIBRARIES FOR DESIGN MOCKUP - DOWNLOAD](https://github.com/pnc-virtual-company/2020-G1-letsgo/blob/master/04%20-%20WIDGETS%20LIBRARY.pptx)
+
+[Download](04 - WIDGETS LIBRARY.pptx)
