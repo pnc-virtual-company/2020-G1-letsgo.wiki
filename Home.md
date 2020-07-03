@@ -5,4 +5,4 @@
 # Documentations
 
 
-<a href="https://lets-go.netlify.app/" target="_blank">ALL DOCUMENTATIONS</a>
+<a href="https://lets-go.netlify.app/" target="_blank">ALL DOCUMENTATIONS HERE</a>
