@@ -5,4 +5,4 @@
 # Documentations
 
 
-[All DOCUMENTATIONS FOR VC2](https://lets-go.netlify.app/)
+<a href="https://lets-go.netlify.app/" target="_blank">ALL DOCUMENTATIONS</a>
